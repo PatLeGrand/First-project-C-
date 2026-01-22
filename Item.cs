@@ -17,4 +17,17 @@ public class Item
     {
         get { return _price * _quantity; }
     }
+    
+    public string Name
+    {
+        get { return _name; }
+    }
+    public decimal Price
+    {
+        get { return _price; }
+    }
+    public int Quantity
+    {
+        get { return _quantity; }
+    }
 }
